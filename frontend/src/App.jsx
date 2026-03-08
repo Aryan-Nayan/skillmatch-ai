@@ -43,9 +43,9 @@ function App() {
 
     try {
 
-      const response = await fetch("http://localhost:5050/analyze", {
-        method: "POST",
-        body: formData
+      const response = await fetch("https://skillmatch-backend-f50s.onrender.com/analyze", {
+      method: "POST",
+      body: formData
       });
 
       const data = await response.json();
